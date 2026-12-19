@@ -66,7 +66,7 @@
                              steht hier nicht „Nutzbar bis". --}}
                         {{ $ablauf['abgelaufen'] ? __('Support endete') : __('Support bis') }}
                     @endif
-                    <strong>{{ $ablauf['datum']->format('d.m.Y') }}</strong>
+                    <strong>{{ \Modules\LaStore\Support\Datum::tagVon($ablauf['datum']) }}</strong>
                 </span>
             @endif
 

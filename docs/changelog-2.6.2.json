@@ -1,0 +1,24 @@
+{
+ "changelog": {
+  "de": {
+   "geaendert": [
+    "Daten und Uhrzeiten richten sich nach Deinen FreeScout-Einstellungen: Das Format folgt dem Land Deiner Zeitzone (Europe/Zurich → 25.12.2026, America/New_York → 12/25/2026), Uhrzeiten stehen in Deiner Zeitzone und mit 12 oder 24 Stunden nach Deiner Wahl."
+   ]
+  },
+  "en": {
+   "geaendert": [
+    "Dates and times follow your FreeScout settings: the format follows the country of your time zone (Europe/Zurich → 25.12.2026, America/New_York → 12/25/2026), and times appear in your time zone with the 12- or 24-hour clock you chose."
+   ]
+  },
+  "fr": {
+   "geaendert": [
+    "Les dates et heures suivent vos réglages FreeScout : le format suit le pays de votre fuseau horaire (Europe/Zurich → 25.12.2026, America/New_York → 12/25/2026), et les heures s’affichent dans votre fuseau horaire, au format 12 ou 24 heures selon votre choix."
+   ]
+  },
+  "it": {
+   "geaendert": [
+    "Date e orari seguono le vostre impostazioni di FreeScout: il formato segue il paese del vostro fuso orario (Europe/Zurich → 25.12.2026, America/New_York → 12/25/2026) e gli orari appaiono nel vostro fuso orario, con l’orologio a 12 o 24 ore secondo la vostra scelta."
+   ]
+  }
+ }
+}

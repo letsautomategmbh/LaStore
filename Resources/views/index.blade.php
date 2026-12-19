@@ -216,7 +216,7 @@
                         @foreach ($sicherungen as $sicherung)
                             <tr>
                                 <td>{{ $sicherung['modul'] }}</td>
-                                <td class="text-muted">{{ \App\User::dateFormat(\Carbon\Carbon::createFromTimestamp($sicherung['zeit']), 'M j, H:i') }}</td>
+                                <td class="text-muted">{{ \Modules\LaStore\Support\Datum::zeitpunkt((int) $sicherung['zeit']) }}</td>
                                 <td class="text-muted">{{ number_format($sicherung['bytes'] / 1048576, 1) }} MB</td>
                                 <td class="text-right">
                                     <form method="POST" action="{{ route('lastore.sicherungen') }}" style="display:inline"
